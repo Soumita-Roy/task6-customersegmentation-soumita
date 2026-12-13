@@ -1,4 +1,4 @@
-# synent-task6-customersegmentation-soumita
+# synent-soumita task6-customersegmentation
 
 **Internship:** Synent Technologies – Data Science Internship  
 **Task:** Task 6 (Intermediate Level)  
